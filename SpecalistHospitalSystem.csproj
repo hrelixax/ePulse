@@ -1,0 +1,3109 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{6B241C7C-1CF1-4957-A184-D9D2DA1925EF}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SpecalistHospitalSystem</RootNamespace>
+    <AssemblyName>SpecalistHospitalSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ApplicationIcon>
+    </ApplicationIcon>
+    <StartupObject>SpecalistHospitalSystem.Program</StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <UseVSHostingProcess>true</UseVSHostingProcess>
+    <Prefer32Bit>false</Prefer32Bit>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=14.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\SAP BusinessObjects\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\iPoint\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=14.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\SAP BusinessObjects\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\iPoint\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=14.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\SAP BusinessObjects\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\iPoint\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=14.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\SAP BusinessObjects\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\iPoint\CrystalDecisions.Windows.Forms.dll</HintPath>
+    </Reference>
+    <Reference Include="DALSpecalistHospitalSystem, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\DALSpecalistHospitalSystem\bin\Debug\DALSpecalistHospitalSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="DOSpecalistHospitalSystem, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\DOSpecalistHospitalSystem\bin\Debug\DOSpecalistHospitalSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Windows\assembly\GAC_MSIL\System.Web.Services\2.0.0.0__b03f5f7f11d50a3a\System.Web.Services.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmAddAvice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAddAvice.Designer.cs">
+      <DependentUpon>frmAddAvice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAssignOPDDrugs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAssignOPDDrugs.designer.cs">
+      <DependentUpon>frmAssignOPDDrugs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFillOPD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFillOPD.Designer.cs">
+      <DependentUpon>frmFillOPD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmImmunisationGyn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmImmunisationGyn.Designer.cs">
+      <DependentUpon>frmImmunisationGyn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmImmunization_ScheduleOPD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmImmunization_ScheduleOPD.Designer.cs">
+      <DependentUpon>frmImmunization_ScheduleOPD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmIPDExpenceSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmIPDExpenceSummary.Designer.cs">
+      <DependentUpon>frmIPDExpenceSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLab.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLab.Designer.cs">
+      <DependentUpon>frmLab.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLabBillingInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLabBillingInfo.Designer.cs">
+      <DependentUpon>frmLabBillingInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLabBillingInfo_Print.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLabBillingInfo_Print.Designer.cs">
+      <DependentUpon>frmLabBillingInfo_Print.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLabTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLabTest.designer.cs">
+      <DependentUpon>frmLabTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOLD_OPD_Certificate_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOLD_OPD_Certificate_List.Designer.cs">
+      <DependentUpon>frmOLD_OPD_Certificate_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOPD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOPD.designer.cs">
+      <DependentUpon>frmOPD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOPDDoctor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOPDDoctor.designer.cs">
+      <DependentUpon>frmOPDDoctor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOPDLabSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOPDLabSummary.Designer.cs">
+      <DependentUpon>frmOPDLabSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOPDLabTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOPDLabTest.Designer.cs">
+      <DependentUpon>frmOPDLabTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPreOLDAssignOPDDrugs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPreOLDAssignOPDDrugs.designer.cs">
+      <DependentUpon>frmPreOLDAssignOPDDrugs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPrint_OLD_OPD_Certificate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrint_OLD_OPD_Certificate.Designer.cs">
+      <DependentUpon>frmPrint_OLD_OPD_Certificate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOldOPDAndLabReceipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOldOPDAndLabReceipt.Designer.cs">
+      <DependentUpon>frmOldOPDAndLabReceipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOLDOPDReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOLDOPDReports.Designer.cs">
+      <DependentUpon>frmOLDOPDReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOLDOPDReportsList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOLDOPDReportsList.Designer.cs">
+      <DependentUpon>frmOLDOPDReportsList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttachOPDReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttachOPDReports.Designer.cs">
+      <DependentUpon>frmAttachOPDReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttachOPDReportsList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttachOPDReportsList.Designer.cs">
+      <DependentUpon>frmAttachOPDReportsList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmRegistration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRegistration.designer.cs">
+      <DependentUpon>frmRegistration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmRegistrationUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRegistrationUpdate.designer.cs">
+      <DependentUpon>frmRegistrationUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmrptOPDPaper.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmrptOPDPaper.Designer.cs">
+      <DependentUpon>frmrptOPDPaper.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPrintCertificate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrintCertificate.Designer.cs">
+      <DependentUpon>frmPrintCertificate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGetUniqueID.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGetUniqueID.Designer.cs">
+      <DependentUpon>frmGetUniqueID.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEDDReportList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEDDReportList.Designer.cs">
+      <DependentUpon>frmEDDReportList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOldSonographySummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOldSonographySummary.Designer.cs">
+      <DependentUpon>frmOldSonographySummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmANCListOfOLDPatient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmANCListOfOLDPatient.Designer.cs">
+      <DependentUpon>frmANCListOfOLDPatient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFillANCVisitDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFillANCVisitDetails.Designer.cs">
+      <DependentUpon>frmFillANCVisitDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFillANCInfoAndInvestigations.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFillANCInfoAndInvestigations.Designer.cs">
+      <DependentUpon>frmFillANCInfoAndInvestigations.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmANCList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmANCList.Designer.cs">
+      <DependentUpon>frmANCList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFillANCRecord.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFillANCRecord.Designer.cs">
+      <DependentUpon>frmFillANCRecord.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFillSonography.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFillSonography.Designer.cs">
+      <DependentUpon>frmFillSonography.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOPDAndIPDLABSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOPDAndIPDLABSummary.Designer.cs">
+      <DependentUpon>frmOPDAndIPDLABSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAddedOn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAddedOn.Designer.cs">
+      <DependentUpon>frmAddedOn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmExpenses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmExpenses.Designer.cs">
+      <DependentUpon>frmExpenses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOPDLABBalance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOPDLABBalance.Designer.cs">
+      <DependentUpon>frmOPDLABBalance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmrptBankDeposition.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmrptBankDeposition.Designer.cs">
+      <DependentUpon>frmrptBankDeposition.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmBankDeposition.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBankDeposition.Designer.cs">
+      <DependentUpon>frmBankDeposition.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DigitToFigure.cs" />
+    <Compile Include="frmAttachment_Receipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttachment_Receipt.Designer.cs">
+      <DependentUpon>frmAttachment_Receipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDailyCollection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDailyCollection.Designer.cs">
+      <DependentUpon>frmDailyCollection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFollowUpDate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFollowUpDate.Designer.cs">
+      <DependentUpon>frmFollowUpDate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOPDList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOPDList.Designer.cs">
+      <DependentUpon>frmOPDList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSearchPatientForMasterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSearchPatientForMasterForm.Designer.cs">
+      <DependentUpon>frmSearchPatientForMasterForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HR\rptRole_Management.cs">
+      <DependentUpon>rptRole_Management.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="HR\rptEmployee_Management.cs">
+      <DependentUpon>rptEmployee_Management.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="HR\rptLeave_Approved_Summary.cs">
+      <DependentUpon>rptLeave_Approved_Summary.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="HR\frmLeave_Approved_Summary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HR\frmLeave_Approved_Summary.Designer.cs">
+      <DependentUpon>frmLeave_Approved_Summary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HR\frmLeave_Application_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HR\frmLeave_Application_List.Designer.cs">
+      <DependentUpon>frmLeave_Application_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HR\frmLeave_Approval_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HR\frmLeave_Approval_List.Designer.cs">
+      <DependentUpon>frmLeave_Approval_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HR\frmLeave_Application.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HR\frmLeave_Application.Designer.cs">
+      <DependentUpon>frmLeave_Application.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HR\frmLeave_Approval.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HR\frmLeave_Approval.Designer.cs">
+      <DependentUpon>frmLeave_Approval.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HR\frmRole_Management.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HR\frmRole_Management.Designer.cs">
+      <DependentUpon>frmRole_Management.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HR\frmEmployee_Management.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HR\frmEmployee_Management.Designer.cs">
+      <DependentUpon>frmEmployee_Management.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HR\frmSearchEmployeeInHR.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HR\frmSearchEmployeeInHR.Designer.cs">
+      <DependentUpon>frmSearchEmployeeInHR.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HR\rptLeave_Slip.cs">
+      <DependentUpon>rptLeave_Slip.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\frmAssignIPDDrugs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmAssignIPDDrugs.Designer.cs">
+      <DependentUpon>frmAssignIPDDrugs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmDeliveryRegister.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmDeliveryRegister.Designer.cs">
+      <DependentUpon>frmDeliveryRegister.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmDeliveryRegisterList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmDeliveryRegisterList.Designer.cs">
+      <DependentUpon>frmDeliveryRegisterList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmFillIPDDischarge.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmFillIPDDischarge.designer.cs">
+      <DependentUpon>frmFillIPDDischarge.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmImmunisationList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmImmunisationList.designer.cs">
+      <DependentUpon>frmImmunisationList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmImmunization_Schedule.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmImmunization_Schedule.designer.cs">
+      <DependentUpon>frmImmunization_Schedule.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmIPDRegistration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmIPDRegistration.designer.cs">
+      <DependentUpon>frmIPDRegistration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmIPDScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmIPDScreen.Designer.cs">
+      <DependentUpon>frmIPDScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmMaster_ImmunizationGyn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmMaster_ImmunizationGyn.Designer.cs">
+      <DependentUpon>frmMaster_ImmunizationGyn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmOldDischargeSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmOldDischargeSummary.Designer.cs">
+      <DependentUpon>frmOldDischargeSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmOldFillDischargeSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmOldFillDischargeSummary.Designer.cs">
+      <DependentUpon>frmOldFillDischargeSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmOLD_IPD_Certificate_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmOLD_IPD_Certificate_List.Designer.cs">
+      <DependentUpon>frmOLD_IPD_Certificate_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmAttachIPDReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmAttachIPDReports.Designer.cs">
+      <DependentUpon>frmAttachIPDReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmDeliveryRegisterReportList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmDeliveryRegisterReportList.Designer.cs">
+      <DependentUpon>frmDeliveryRegisterReportList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmFillManualIPDBill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmFillManualIPDBill.Designer.cs">
+      <DependentUpon>frmFillManualIPDBill.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmManualIPDBillList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmManualIPDBillList.Designer.cs">
+      <DependentUpon>frmManualIPDBillList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\DataGridViewDateTimePickerColumn.cs" />
+    <Compile Include="IPD\frmOLDIPDReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmOLDIPDReports.Designer.cs">
+      <DependentUpon>frmOLDIPDReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmPrintIPDCertificate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmPrintIPDCertificate.Designer.cs">
+      <DependentUpon>frmPrintIPDCertificate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmPrint_OLD_IPD_Certificate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmPrint_OLD_IPD_Certificate.Designer.cs">
+      <DependentUpon>frmPrint_OLD_IPD_Certificate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmSurgicalProceduresForIPD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmSurgicalProceduresForIPD.designer.cs">
+      <DependentUpon>frmSurgicalProceduresForIPD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmUpdateDrugList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmUpdateDrugList.designer.cs">
+      <DependentUpon>frmUpdateDrugList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmUpdatePatientStatus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmUpdatePatientStatus.Designer.cs">
+      <DependentUpon>frmUpdatePatientStatus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmUpdateAllTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmUpdateAllTest.Designer.cs">
+      <DependentUpon>frmUpdateAllTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmIPDOutstanding.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmIPDOutstanding.Designer.cs">
+      <DependentUpon>frmIPDOutstanding.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmOldIPDBills.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmOldIPDBills.Designer.cs">
+      <DependentUpon>frmOldIPDBills.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmPending_Payments_IPD_Lab_PrintFill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmPending_Payments_IPD_Lab_PrintFill.Designer.cs">
+      <DependentUpon>frmPending_Payments_IPD_Lab_PrintFill.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmPending_Payments_IPD_Lab_Print.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmPending_Payments_IPD_Lab_Print.Designer.cs">
+      <DependentUpon>frmPending_Payments_IPD_Lab_Print.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmPrintLabTestBill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmPrintLabTestBill.Designer.cs">
+      <DependentUpon>frmPrintLabTestBill.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmConsultantVisitsSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmConsultantVisitsSummary.Designer.cs">
+      <DependentUpon>frmConsultantVisitsSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmViewPDF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmViewPDF.Designer.cs">
+      <DependentUpon>frmViewPDF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmSurgicalProceduresSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmSurgicalProceduresSummary.Designer.cs">
+      <DependentUpon>frmSurgicalProceduresSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmIPDDischarge.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmIPDDischarge.Designer.cs">
+      <DependentUpon>frmIPDDischarge.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmFillIPDBilling.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmFillIPDBilling.Designer.cs">
+      <DependentUpon>frmFillIPDBilling.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmIPDBilling.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmIPDBilling.Designer.cs">
+      <DependentUpon>frmIPDBilling.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmDrugsAndDisposables.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmDrugsAndDisposables.Designer.cs">
+      <DependentUpon>frmDrugsAndDisposables.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmIPDSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmIPDSummary.Designer.cs">
+      <DependentUpon>frmIPDSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmDailyAdmissionReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmDailyAdmissionReport.Designer.cs">
+      <DependentUpon>frmDailyAdmissionReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmPatientTransfer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmPatientTransfer.Designer.cs">
+      <DependentUpon>frmPatientTransfer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmHospProcesuresAndVisitsForIPD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmHospProcesuresAndVisitsForIPD.designer.cs">
+      <DependentUpon>frmHospProcesuresAndVisitsForIPD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmECGAndRadiologyTests.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmECGAndRadiologyTests.Designer.cs">
+      <DependentUpon>frmECGAndRadiologyTests.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmFillIPD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmFillIPD.Designer.cs">
+      <DependentUpon>frmFillIPD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmIPDMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmIPDMain.Designer.cs">
+      <DependentUpon>frmIPDMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\frmLabTestForIPD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\frmLabTestForIPD.designer.cs">
+      <DependentUpon>frmLabTestForIPD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\HospManagement\frmHospManagement_OTPreparationRecord.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\HospManagement\frmHospManagement_OTPreparationRecord.Designer.cs">
+      <DependentUpon>frmHospManagement_OTPreparationRecord.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\HospManagement\frmHospManagement_FumigationRecord.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\HospManagement\frmHospManagement_FumigationRecord.Designer.cs">
+      <DependentUpon>frmHospManagement_FumigationRecord.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\HospManagement\HospManagementReports\frmOTPreparationRecordList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\HospManagement\HospManagementReports\frmOTPreparationRecordList.Designer.cs">
+      <DependentUpon>frmOTPreparationRecordList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\HospManagement\HospManagementReports\frmFumigationRecordList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\HospManagement\HospManagementReports\frmFumigationRecordList.Designer.cs">
+      <DependentUpon>frmFumigationRecordList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\HospManagement\HospManagementReports\rptOTPreparationRecord.cs">
+      <DependentUpon>rptOTPreparationRecord.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\HospManagement\HospManagementReports\rptFumigationRecord.cs">
+      <DependentUpon>rptFumigationRecord.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\FINAL_BILL_NEW.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FINAL_BILL_NEW.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptConsentForm.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptConsentForm.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptDischargeSummary.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptDischargeSummary.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptform.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptform.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptImmunisationSchedule.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptImmunisationSchedule.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptImmunisationScheduleIPDGyn.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptImmunisationScheduleIPDGyn.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptOLDDischargeSummary.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptOLDDischargeSummary.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptPrescription1.cs">
+      <DependentUpon>rptPrescription.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptPrescription11.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptPrescription1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptProvisionalBill.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptProvisionalBill.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptProvisionalBill_Manual.cs">
+      <DependentUpon>rptProvisionalBill_Manual.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\IPDCertificates\rptOTConsent.cs">
+      <DependentUpon>rptOTConsent.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\IPDCertificates\rptMedicoLegalCertificate.cs">
+      <DependentUpon>rptMedicoLegalCertificate.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\IPDCertificates\rptMedicalCertificate.cs">
+      <DependentUpon>rptMedicalCertificate.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\IPDCertificates\rptHighRiskConsent.cs">
+      <DependentUpon>rptHighRiskConsent.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptDeliveryReport.cs">
+      <DependentUpon>rptDeliveryReport.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptManualBill.cs">
+      <DependentUpon>rptManualBill.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptIPDLabPaymentReceiptProvisional.cs">
+      <DependentUpon>rptIPDLabPaymentReceiptProvisional.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptFinalIPDLabDetails.cs">
+      <DependentUpon>rptFinalIPDLabDetails.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptIPDOutstandingNew.cs">
+      <DependentUpon>rptIPDOutstandingNew.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptFollowUpDateIPD.cs">
+      <DependentUpon>rptFollowUpDateIPD.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptIPDBilling.cs">
+      <DependentUpon>rptIPDBilling.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptConsultantVisitSummary.cs">
+      <DependentUpon>rptConsultantVisitSummary.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptAllTestListForPatient.cs">
+      <DependentUpon>rptAllTestListForPatient.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptIPDLABSummary.cs">
+      <DependentUpon>rptIPDLABSummary.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptIPDPatientInfoList1.cs">
+      <DependentUpon>rptIPDPatientInfoList1.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptDrugsReplacementList.cs">
+      <DependentUpon>rptDrugsReplacementList.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptIPDPaper.cs">
+      <DependentUpon>rptIPDPaper.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptSurgicalProceduresSummary.cs">
+      <DependentUpon>rptSurgicalProceduresSummary.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptDailyAdmissionReport.cs">
+      <DependentUpon>rptDailyAdmissionReport.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptIPDSummary.cs">
+      <DependentUpon>rptIPDSummary.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\ReportViewerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\IPDReports\ReportViewerForm.Designer.cs">
+      <DependentUpon>ReportViewerForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptIPDLabPaymentReceipt.cs">
+      <DependentUpon>rptIPDLabPaymentReceipt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptIPDAdvancePaymentReceipt.cs">
+      <DependentUpon>rptIPDAdvancePaymentReceipt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\IPDReports\rptPendingIPDorLabReceipt.cs">
+      <DependentUpon>rptPendingIPDorLabReceipt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\PMC\frmDHIS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\PMC\frmDHIS.Designer.cs">
+      <DependentUpon>frmDHIS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\PMC\frmPMC_MTP_Cases.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\PMC\frmPMC_MTP_Cases.Designer.cs">
+      <DependentUpon>frmPMC_MTP_Cases.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\PMC\frmPMC_CommunicableDiseasesModule.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\PMC\frmPMC_CommunicableDiseasesModule.Designer.cs">
+      <DependentUpon>frmPMC_CommunicableDiseasesModule.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\PMC\PMCReports\frmMTPCasesReportList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\PMC\PMCReports\frmMTPCasesReportList.Designer.cs">
+      <DependentUpon>frmMTPCasesReportList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\PMC\PMCReports\frmCommunicableDiseasesList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\PMC\PMCReports\frmCommunicableDiseasesList.Designer.cs">
+      <DependentUpon>frmCommunicableDiseasesList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\PMC\PMCReports\frmPMC_DHISList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\PMC\PMCReports\frmPMC_DHISList.Designer.cs">
+      <DependentUpon>frmPMC_DHISList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IPD\PMC\PMCReports\rptCommunicableDiseases.cs">
+      <DependentUpon>rptCommunicableDiseases.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\PMC\PMCReports\rptMTPCases.cs">
+      <DependentUpon>rptMTPCases.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="IPD\PMC\PMCReports\rptPMC_DHIS1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptPMC_DHIS.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="IPD\TestForm1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IPD\TestForm1.Designer.cs">
+      <DependentUpon>TestForm1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_OPDDrugs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_OPDDrugs.designer.cs">
+      <DependentUpon>frmMaster_OPDDrugs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmsearchOPDDrugLists.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmsearchOPDDrugLists.designer.cs">
+      <DependentUpon>frmsearchOPDDrugLists.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmStandardDischargeSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmStandardDischargeSummary.Designer.cs">
+      <DependentUpon>frmStandardDischargeSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmLicenceSchedule.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmLicenceSchedule.designer.cs">
+      <DependentUpon>frmLicenceSchedule.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmLicenceScheduleList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmLicenceScheduleList.designer.cs">
+      <DependentUpon>frmLicenceScheduleList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmReferralPaymentModule.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmReferralPaymentModule.Designer.cs">
+      <DependentUpon>frmReferralPaymentModule.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmReferralPaymentModuleList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmReferralPaymentModuleList.Designer.cs">
+      <DependentUpon>frmReferralPaymentModuleList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmReferralPaymentSummaryList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmReferralPaymentSummaryList.Designer.cs">
+      <DependentUpon>frmReferralPaymentSummaryList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmTDSDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmTDSDetails.Designer.cs">
+      <DependentUpon>frmTDSDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmTDSDetailsSummaryList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmTDSDetailsSummaryList.Designer.cs">
+      <DependentUpon>frmTDSDetailsSummaryList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PRO\frmPrint_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRO\frmPrint_Report.Designer.cs">
+      <DependentUpon>frmPrint_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PRO\frmSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRO\frmSearch.Designer.cs">
+      <DependentUpon>frmSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PRO\rptMaster_Medical_Camp.cs">
+      <DependentUpon>rptMaster_Medical_Camp.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="PRO\frmMaster_Medical_Camp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRO\frmMaster_Medical_Camp.Designer.cs">
+      <DependentUpon>frmMaster_Medical_Camp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PRO\frmMaster_Call_Entry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PRO\frmMaster_Call_Entry.Designer.cs">
+      <DependentUpon>frmMaster_Call_Entry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchAdmission_Type.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchAdmission_Type.Designer.cs">
+      <DependentUpon>frmSearchAdmission_Type.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_AdmissionType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_AdmissionType.Designer.cs">
+      <DependentUpon>frmMaster_AdmissionType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchMaster_Administration_Charges_Percentage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchMaster_Administration_Charges_Percentage.Designer.cs">
+      <DependentUpon>frmSearchMaster_Administration_Charges_Percentage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_Administration_Charges_Percentage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_Administration_Charges_Percentage.Designer.cs">
+      <DependentUpon>frmMaster_Administration_Charges_Percentage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchEmergency_Charges.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchEmergency_Charges.Designer.cs">
+      <DependentUpon>frmSearchEmergency_Charges.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_Emergency_Charges.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_Emergency_Charges.Designer.cs">
+      <DependentUpon>frmMaster_Emergency_Charges.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchfrmOPDSurgicalProcedures.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchfrmOPDSurgicalProcedures.Designer.cs">
+      <DependentUpon>frmSearchfrmOPDSurgicalProcedures.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmOPDSurgicalProcedures.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmOPDSurgicalProcedures.Designer.cs">
+      <DependentUpon>frmOPDSurgicalProcedures.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchRoomSegment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchRoomSegment.Designer.cs">
+      <DependentUpon>frmSearchRoomSegment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_RoomSegment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_RoomSegment.Designer.cs">
+      <DependentUpon>frmMaster_RoomSegment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchVisitingConsultant.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchVisitingConsultant.Designer.cs">
+      <DependentUpon>frmSearchVisitingConsultant.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_VisitingConsultant.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_VisitingConsultant.Designer.cs">
+      <DependentUpon>frmMaster_VisitingConsultant.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchAnaesthesia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchAnaesthesia.Designer.cs">
+      <DependentUpon>frmSearchAnaesthesia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmMasterAnaesthesia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmMasterAnaesthesia.Designer.cs">
+      <DependentUpon>frmMasterAnaesthesia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchDrugsAndDisposables.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchDrugsAndDisposables.Designer.cs">
+      <DependentUpon>frmSearchDrugsAndDisposables.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmMasterDrugsAndDisposables.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmMasterDrugsAndDisposables.Designer.cs">
+      <DependentUpon>frmMasterDrugsAndDisposables.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchSurgicalProcedures.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchSurgicalProcedures.Designer.cs">
+      <DependentUpon>frmSearchSurgicalProcedures.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchRadiologyTests.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchRadiologyTests.Designer.cs">
+      <DependentUpon>frmSearchRadiologyTests.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmMasterLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmMasterLogin.Designer.cs">
+      <DependentUpon>frmMasterLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_SurgicalProcedures.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_SurgicalProcedures.Designer.cs">
+      <DependentUpon>frmMaster_SurgicalProcedures.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_RadiologyTests.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_RadiologyTests.Designer.cs">
+      <DependentUpon>frmMaster_RadiologyTests.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchProcedures.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchProcedures.Designer.cs">
+      <DependentUpon>frmSearchProcedures.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_Procedures.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_Procedures.Designer.cs">
+      <DependentUpon>frmMaster_Procedures.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchLabTests.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchLabTests.Designer.cs">
+      <DependentUpon>frmSearchLabTests.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_LabTests.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_LabTests.Designer.cs">
+      <DependentUpon>frmMaster_LabTests.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_Consultant.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_Consultant.Designer.cs">
+      <DependentUpon>frmMaster_Consultant.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchEmployee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchEmployee.Designer.cs">
+      <DependentUpon>frmSearchEmployee.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_Employee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_Employee.Designer.cs">
+      <DependentUpon>frmMaster_Employee.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_ReferredDoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmMaster_ReferredDoc.Designer.cs">
+      <DependentUpon>frmMaster_ReferredDoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSetConnectionString.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSetConnectionString.Designer.cs">
+      <DependentUpon>frmSetConnectionString.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLABSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLABSummary.Designer.cs">
+      <DependentUpon>frmLABSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOPDSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOPDSummary.Designer.cs">
+      <DependentUpon>frmOPDSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOPDHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOPDHistory.Designer.cs">
+      <DependentUpon>frmOPDHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOPDBillingInfo_Print.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOPDBillingInfo_Print.Designer.cs">
+      <DependentUpon>frmOPDBillingInfo_Print.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOPDBillingInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOPDBillingInfo.Designer.cs">
+      <DependentUpon>frmOPDBillingInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmrptLabPaymentReceipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmrptLabPaymentReceipt.Designer.cs">
+      <DependentUpon>frmrptLabPaymentReceipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmrptLABSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmrptLABSummary.Designer.cs">
+      <DependentUpon>frmrptLABSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmrptOPDPaymentReceipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmrptOPDPaymentReceipt.Designer.cs">
+      <DependentUpon>frmrptOPDPaymentReceipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmrptOPDSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmrptOPDSummary.Designer.cs">
+      <DependentUpon>frmrptOPDSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmrptPatientLabTests.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmrptPatientLabTests.Designer.cs">
+      <DependentUpon>frmrptPatientLabTests.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSearchPatient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSearchPatient.Designer.cs">
+      <DependentUpon>frmSearchPatient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMain.Designer.cs">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchDoctor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterTables\frmSearchDoctor.Designer.cs">
+      <DependentUpon>frmSearchDoctor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Reports\OPDPaperWaiting.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>OPDPaperWaiting.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptImmunisationScheduleOPDGyn.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptImmunisationScheduleOPDGyn.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptIPDPendingDailyCollection.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptIPDPendingDailyCollection.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptLabOPDSummary.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptLabOPDSummary.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptOPDDailyCollection.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptOPDDailyCollection.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptReferralPaymentModuleDetail1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptReferralPaymentModuleDetail.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptDrugsAdvice.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptDrugsAdvice.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptFitnessCertificate.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptFitnessCertificate.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptImmunisationScheduleOPD.cs">
+      <DependentUpon>rptImmunisationScheduleOPD.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptMedicalCertificate_OPD2.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptMedicalCertificate_OPD.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptOldOpdAndLabPaymentReceipt.cs">
+      <DependentUpon>rptOldOpdAndLabPaymentReceipt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptMedicoLegalCertificate_OPD.cs">
+      <DependentUpon>rptMedicoLegalCertificate_OPD.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptOPDPaperPre.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptOPDPaperPre.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptPrescription.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptPrescription.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptOPDPaper.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptOPDPaper.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptOPDPaymentReceipt_WithTable.cs">
+      <DependentUpon>rptOPDPaymentReceipt_WithTable.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptIPDExpenceSummary.cs">
+      <DependentUpon>rptIPDExpenceSummary.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptLicenceSchedule1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptLicenceSchedule.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptReferralConsultantPaymentModule1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptReferralConsultantPaymentModule.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptTDSDetails1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptTDSDetails.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptOPDHistory.cs">
+      <DependentUpon>rptOPDHistory.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptHeading_old.cs">
+      <DependentUpon>rptHeading_old.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptBirthCertificate.cs">
+      <DependentUpon>rptBirthCertificate.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptFitToTravelCertificate.cs">
+      <DependentUpon>rptFitToTravelCertificate.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptHeading.cs">
+      <DependentUpon>rptHeading.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptOPDSummary.cs">
+      <DependentUpon>rptOPDSummary.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptEDDReport.cs">
+      <DependentUpon>rptEDDReport.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptPrescription1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptPrescription1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptSickCertificate.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptSickCertificate.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptSonography.cs">
+      <DependentUpon>rptSonography.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptPhysicalFitness.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptPhysicalFitness.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <EmbeddedResource Include="frmAddAvice.resx">
+      <DependentUpon>frmAddAvice.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAssignOPDDrugs.resx">
+      <DependentUpon>frmAssignOPDDrugs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFillOPD.resx">
+      <DependentUpon>frmFillOPD.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmImmunisationGyn.resx">
+      <DependentUpon>frmImmunisationGyn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmImmunization_ScheduleOPD.resx">
+      <DependentUpon>frmImmunization_ScheduleOPD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmIPDExpenceSummary.resx">
+      <DependentUpon>frmIPDExpenceSummary.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLab.resx">
+      <DependentUpon>frmLab.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLabBillingInfo.resx">
+      <DependentUpon>frmLabBillingInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLabBillingInfo_Print.resx">
+      <DependentUpon>frmLabBillingInfo_Print.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLabTest.resx">
+      <DependentUpon>frmLabTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOLD_OPD_Certificate_List.resx">
+      <DependentUpon>frmOLD_OPD_Certificate_List.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOPD.resx">
+      <DependentUpon>frmOPD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOPDDoctor.resx">
+      <DependentUpon>frmOPDDoctor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOPDLabSummary.resx">
+      <DependentUpon>frmOPDLabSummary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOPDLabTest.resx">
+      <DependentUpon>frmOPDLabTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPreOLDAssignOPDDrugs.resx">
+      <DependentUpon>frmPreOLDAssignOPDDrugs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPrint_OLD_OPD_Certificate.resx">
+      <DependentUpon>frmPrint_OLD_OPD_Certificate.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOldOPDAndLabReceipt.resx">
+      <DependentUpon>frmOldOPDAndLabReceipt.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOLDOPDReports.resx">
+      <DependentUpon>frmOLDOPDReports.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOLDOPDReportsList.resx">
+      <DependentUpon>frmOLDOPDReportsList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAttachOPDReports.resx">
+      <DependentUpon>frmAttachOPDReports.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAttachOPDReportsList.resx">
+      <DependentUpon>frmAttachOPDReportsList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRegistration.resx">
+      <DependentUpon>frmRegistration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRegistrationUpdate.resx">
+      <DependentUpon>frmRegistrationUpdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmrptOPDPaper.resx">
+      <DependentUpon>frmrptOPDPaper.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPrintCertificate.resx">
+      <DependentUpon>frmPrintCertificate.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGetUniqueID.resx">
+      <DependentUpon>frmGetUniqueID.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEDDReportList.resx">
+      <DependentUpon>frmEDDReportList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOldSonographySummary.resx">
+      <DependentUpon>frmOldSonographySummary.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmANCListOfOLDPatient.resx">
+      <DependentUpon>frmANCListOfOLDPatient.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFillANCVisitDetails.resx">
+      <DependentUpon>frmFillANCVisitDetails.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFillANCInfoAndInvestigations.resx">
+      <DependentUpon>frmFillANCInfoAndInvestigations.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmANCList.resx">
+      <DependentUpon>frmANCList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFillANCRecord.resx">
+      <DependentUpon>frmFillANCRecord.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFillSonography.resx">
+      <DependentUpon>frmFillSonography.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOPDAndIPDLABSummary.resx">
+      <DependentUpon>frmOPDAndIPDLABSummary.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAddedOn.resx">
+      <DependentUpon>frmAddedOn.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmExpenses.resx">
+      <DependentUpon>frmExpenses.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOPDLABBalance.resx">
+      <DependentUpon>frmOPDLABBalance.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmrptBankDeposition.resx">
+      <DependentUpon>frmrptBankDeposition.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBankDeposition.resx">
+      <DependentUpon>frmBankDeposition.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAttachment_Receipt.resx">
+      <DependentUpon>frmAttachment_Receipt.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDailyCollection.resx">
+      <DependentUpon>frmDailyCollection.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFollowUpDate.resx">
+      <DependentUpon>frmFollowUpDate.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOPDList.resx">
+      <DependentUpon>frmOPDList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSearchPatientForMasterForm.resx">
+      <DependentUpon>frmSearchPatientForMasterForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HR\rptRole_Management.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptRole_Management.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HR\rptEmployee_Management.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptEmployee_Management.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HR\rptLeave_Approved_Summary.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptLeave_Approved_Summary.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HR\frmLeave_Approved_Summary.resx">
+      <DependentUpon>frmLeave_Approved_Summary.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HR\frmLeave_Application_List.resx">
+      <DependentUpon>frmLeave_Application_List.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HR\frmLeave_Approval_List.resx">
+      <DependentUpon>frmLeave_Approval_List.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HR\frmLeave_Application.resx">
+      <DependentUpon>frmLeave_Application.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HR\frmLeave_Approval.resx">
+      <DependentUpon>frmLeave_Approval.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HR\frmRole_Management.resx">
+      <DependentUpon>frmRole_Management.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HR\frmEmployee_Management.resx">
+      <DependentUpon>frmEmployee_Management.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HR\frmSearchEmployeeInHR.resx">
+      <DependentUpon>frmSearchEmployeeInHR.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HR\rptLeave_Slip.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptLeave_Slip.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmAssignIPDDrugs.resx">
+      <DependentUpon>frmAssignIPDDrugs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmDeliveryRegister.resx">
+      <DependentUpon>frmDeliveryRegister.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmDeliveryRegisterList.resx">
+      <DependentUpon>frmDeliveryRegisterList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmFillIPDDischarge.resx">
+      <DependentUpon>frmFillIPDDischarge.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmImmunisationList.resx">
+      <DependentUpon>frmImmunisationList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmImmunization_Schedule.resx">
+      <DependentUpon>frmImmunization_Schedule.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmIPDRegistration.resx">
+      <DependentUpon>frmIPDRegistration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmIPDScreen.resx">
+      <DependentUpon>frmIPDScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmMaster_ImmunizationGyn.resx">
+      <DependentUpon>frmMaster_ImmunizationGyn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmOldDischargeSummary.resx">
+      <DependentUpon>frmOldDischargeSummary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmOldFillDischargeSummary.resx">
+      <DependentUpon>frmOldFillDischargeSummary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmOLD_IPD_Certificate_List.resx">
+      <DependentUpon>frmOLD_IPD_Certificate_List.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmAttachIPDReports.resx">
+      <DependentUpon>frmAttachIPDReports.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmDeliveryRegisterReportList.resx">
+      <DependentUpon>frmDeliveryRegisterReportList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmFillManualIPDBill.resx">
+      <DependentUpon>frmFillManualIPDBill.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmManualIPDBillList.resx">
+      <DependentUpon>frmManualIPDBillList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmOLDIPDReports.resx">
+      <DependentUpon>frmOLDIPDReports.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmPrintIPDCertificate.resx">
+      <DependentUpon>frmPrintIPDCertificate.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmPrint_OLD_IPD_Certificate.resx">
+      <DependentUpon>frmPrint_OLD_IPD_Certificate.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmSurgicalProceduresForIPD.resx">
+      <DependentUpon>frmSurgicalProceduresForIPD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmUpdateDrugList.resx">
+      <DependentUpon>frmUpdateDrugList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmUpdatePatientStatus.resx">
+      <DependentUpon>frmUpdatePatientStatus.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmUpdateAllTest.resx">
+      <DependentUpon>frmUpdateAllTest.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmIPDOutstanding.resx">
+      <DependentUpon>frmIPDOutstanding.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmOldIPDBills.resx">
+      <DependentUpon>frmOldIPDBills.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmPending_Payments_IPD_Lab_PrintFill.resx">
+      <DependentUpon>frmPending_Payments_IPD_Lab_PrintFill.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmPending_Payments_IPD_Lab_Print.resx">
+      <DependentUpon>frmPending_Payments_IPD_Lab_Print.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmPrintLabTestBill.resx">
+      <DependentUpon>frmPrintLabTestBill.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmConsultantVisitsSummary.resx">
+      <DependentUpon>frmConsultantVisitsSummary.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmViewPDF.resx">
+      <DependentUpon>frmViewPDF.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmSurgicalProceduresSummary.resx">
+      <DependentUpon>frmSurgicalProceduresSummary.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmIPDDischarge.resx">
+      <DependentUpon>frmIPDDischarge.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmFillIPDBilling.resx">
+      <DependentUpon>frmFillIPDBilling.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmIPDBilling.resx">
+      <DependentUpon>frmIPDBilling.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmDrugsAndDisposables.resx">
+      <DependentUpon>frmDrugsAndDisposables.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmIPDSummary.resx">
+      <DependentUpon>frmIPDSummary.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmDailyAdmissionReport.resx">
+      <DependentUpon>frmDailyAdmissionReport.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmPatientTransfer.resx">
+      <DependentUpon>frmPatientTransfer.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmHospProcesuresAndVisitsForIPD.resx">
+      <DependentUpon>frmHospProcesuresAndVisitsForIPD.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmECGAndRadiologyTests.resx">
+      <DependentUpon>frmECGAndRadiologyTests.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmFillIPD.resx">
+      <DependentUpon>frmFillIPD.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmIPDMain.resx">
+      <DependentUpon>frmIPDMain.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\frmLabTestForIPD.resx">
+      <DependentUpon>frmLabTestForIPD.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\HospManagement\frmHospManagement_OTPreparationRecord.resx">
+      <DependentUpon>frmHospManagement_OTPreparationRecord.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\HospManagement\frmHospManagement_FumigationRecord.resx">
+      <DependentUpon>frmHospManagement_FumigationRecord.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\HospManagement\HospManagementReports\frmOTPreparationRecordList.resx">
+      <DependentUpon>frmOTPreparationRecordList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\HospManagement\HospManagementReports\frmFumigationRecordList.resx">
+      <DependentUpon>frmFumigationRecordList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\HospManagement\HospManagementReports\rptOTPreparationRecord.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptOTPreparationRecord.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\HospManagement\HospManagementReports\rptFumigationRecord.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptFumigationRecord.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\FINAL_BILL_NEW.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>FINAL_BILL_NEW.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptConsentForm.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptConsentForm.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptDischargeSummary.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptDischargeSummary.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptform.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptform.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptImmunisationSchedule.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptImmunisationSchedule.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptImmunisationScheduleIPDGyn.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptImmunisationScheduleIPDGyn.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptOLDDischargeSummary.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptOLDDischargeSummary.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptPrescription.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptPrescription1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptPrescription1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptPrescription11.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptProvisionalBill.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptProvisionalBill.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptProvisionalBill_Manual.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptProvisionalBill_Manual.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\IPDCertificates\rptOTConsent.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptOTConsent.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\IPDCertificates\rptMedicoLegalCertificate.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMedicoLegalCertificate.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\IPDCertificates\rptMedicalCertificate.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMedicalCertificate.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\IPDCertificates\rptHighRiskConsent.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptHighRiskConsent.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptDeliveryReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptDeliveryReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptManualBill.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptManualBill.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptIPDLabPaymentReceiptProvisional.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptIPDLabPaymentReceiptProvisional.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptFinalIPDLabDetails.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptFinalIPDLabDetails.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptIPDOutstandingNew.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptIPDOutstandingNew.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptFollowUpDateIPD.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptFollowUpDateIPD.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptIPDBilling.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptIPDBilling.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptConsultantVisitSummary.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptConsultantVisitSummary.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptAllTestListForPatient.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptAllTestListForPatient.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptIPDLABSummary.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptIPDLABSummary.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptIPDPatientInfoList1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptIPDPatientInfoList1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptDrugsReplacementList.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptDrugsReplacementList.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptIPDPaper.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptIPDPaper.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptSurgicalProceduresSummary.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptSurgicalProceduresSummary.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptDailyAdmissionReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptDailyAdmissionReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptIPDSummary.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptIPDSummary.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\ReportViewerForm.resx">
+      <DependentUpon>ReportViewerForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptIPDLabPaymentReceipt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptIPDLabPaymentReceipt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptIPDAdvancePaymentReceipt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptIPDAdvancePaymentReceipt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\IPDReports\rptPendingIPDorLabReceipt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptPendingIPDorLabReceipt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\PMC\frmDHIS.resx">
+      <DependentUpon>frmDHIS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\PMC\frmPMC_MTP_Cases.resx">
+      <DependentUpon>frmPMC_MTP_Cases.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\PMC\frmPMC_CommunicableDiseasesModule.resx">
+      <DependentUpon>frmPMC_CommunicableDiseasesModule.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\PMC\PMCReports\frmMTPCasesReportList.resx">
+      <DependentUpon>frmMTPCasesReportList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\PMC\PMCReports\frmCommunicableDiseasesList.resx">
+      <DependentUpon>frmCommunicableDiseasesList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\PMC\PMCReports\frmPMC_DHISList.resx">
+      <DependentUpon>frmPMC_DHISList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\PMC\PMCReports\rptCommunicableDiseases.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptCommunicableDiseases.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\PMC\PMCReports\rptMTPCases.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMTPCases.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\PMC\PMCReports\rptPMC_DHIS.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptPMC_DHIS1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IPD\TestForm1.resx">
+      <DependentUpon>TestForm1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmMaster_OPDDrugs.resx">
+      <DependentUpon>frmMaster_OPDDrugs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmsearchOPDDrugLists.resx">
+      <DependentUpon>frmsearchOPDDrugLists.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmStandardDischargeSummary.resx">
+      <DependentUpon>frmStandardDischargeSummary.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmLicenceSchedule.resx">
+      <DependentUpon>frmLicenceSchedule.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmLicenceScheduleList.resx">
+      <DependentUpon>frmLicenceScheduleList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmReferralPaymentModule.resx">
+      <DependentUpon>frmReferralPaymentModule.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmReferralPaymentModuleList.resx">
+      <DependentUpon>frmReferralPaymentModuleList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmReferralPaymentSummaryList.resx">
+      <DependentUpon>frmReferralPaymentSummaryList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmTDSDetails.resx">
+      <DependentUpon>frmTDSDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmTDSDetailsSummaryList.resx">
+      <DependentUpon>frmTDSDetailsSummaryList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRO\frmPrint_Report.resx">
+      <DependentUpon>frmPrint_Report.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRO\frmSearch.resx">
+      <DependentUpon>frmSearch.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRO\rptMaster_Medical_Camp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Medical_Camp.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRO\frmMaster_Medical_Camp.resx">
+      <DependentUpon>frmMaster_Medical_Camp.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRO\frmMaster_Call_Entry.resx">
+      <DependentUpon>frmMaster_Call_Entry.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmSearchAdmission_Type.resx">
+      <DependentUpon>frmSearchAdmission_Type.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmMaster_AdmissionType.resx">
+      <DependentUpon>frmMaster_AdmissionType.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmSearchMaster_Administration_Charges_Percentage.resx">
+      <DependentUpon>frmSearchMaster_Administration_Charges_Percentage.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmMaster_Administration_Charges_Percentage.resx">
+      <DependentUpon>frmMaster_Administration_Charges_Percentage.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmSearchEmergency_Charges.resx">
+      <DependentUpon>frmSearchEmergency_Charges.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmMaster_Emergency_Charges.resx">
+      <DependentUpon>frmMaster_Emergency_Charges.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmSearchfrmOPDSurgicalProcedures.resx">
+      <DependentUpon>frmSearchfrmOPDSurgicalProcedures.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmOPDSurgicalProcedures.resx">
+      <DependentUpon>frmOPDSurgicalProcedures.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmSearchRoomSegment.resx">
+      <DependentUpon>frmSearchRoomSegment.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmMaster_RoomSegment.resx">
+      <DependentUpon>frmMaster_RoomSegment.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmSearchVisitingConsultant.resx">
+      <DependentUpon>frmSearchVisitingConsultant.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmMaster_VisitingConsultant.resx">
+      <DependentUpon>frmMaster_VisitingConsultant.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmSearchAnaesthesia.resx">
+      <DependentUpon>frmSearchAnaesthesia.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmMasterAnaesthesia.resx">
+      <DependentUpon>frmMasterAnaesthesia.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmSearchDrugsAndDisposables.resx">
+      <DependentUpon>frmSearchDrugsAndDisposables.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmMasterDrugsAndDisposables.resx">
+      <DependentUpon>frmMasterDrugsAndDisposables.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmSearchSurgicalProcedures.resx">
+      <DependentUpon>frmSearchSurgicalProcedures.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmSearchRadiologyTests.resx">
+      <DependentUpon>frmSearchRadiologyTests.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmMasterLogin.resx">
+      <DependentUpon>frmMasterLogin.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmMaster_SurgicalProcedures.resx">
+      <DependentUpon>frmMaster_SurgicalProcedures.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmMaster_RadiologyTests.resx">
+      <DependentUpon>frmMaster_RadiologyTests.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmSearchProcedures.resx">
+      <DependentUpon>frmSearchProcedures.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmMaster_Procedures.resx">
+      <DependentUpon>frmMaster_Procedures.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmSearchLabTests.resx">
+      <DependentUpon>frmSearchLabTests.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmMaster_LabTests.resx">
+      <DependentUpon>frmMaster_LabTests.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmMaster_Consultant.resx">
+      <DependentUpon>frmMaster_Consultant.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmSearchEmployee.resx">
+      <DependentUpon>frmSearchEmployee.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmMaster_Employee.resx">
+      <DependentUpon>frmMaster_Employee.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmMaster_ReferredDoc.resx">
+      <DependentUpon>frmMaster_ReferredDoc.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSetConnectionString.resx">
+      <DependentUpon>frmSetConnectionString.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLABSummary.resx">
+      <DependentUpon>frmLABSummary.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOPDSummary.resx">
+      <DependentUpon>frmOPDSummary.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOPDHistory.resx">
+      <DependentUpon>frmOPDHistory.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOPDBillingInfo_Print.resx">
+      <DependentUpon>frmOPDBillingInfo_Print.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOPDBillingInfo.resx">
+      <DependentUpon>frmOPDBillingInfo.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmrptLabPaymentReceipt.resx">
+      <DependentUpon>frmrptLabPaymentReceipt.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmrptLABSummary.resx">
+      <DependentUpon>frmrptLABSummary.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmrptOPDPaymentReceipt.resx">
+      <DependentUpon>frmrptOPDPaymentReceipt.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmrptOPDSummary.resx">
+      <DependentUpon>frmrptOPDSummary.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmrptPatientLabTests.resx">
+      <DependentUpon>frmrptPatientLabTests.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSearchPatient.resx">
+      <DependentUpon>frmSearchPatient.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMain.resx">
+      <DependentUpon>frmMain.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterTables\frmSearchDoctor.resx">
+      <DependentUpon>frmSearchDoctor.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PRO\rptMaster_Call_Entry.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Call_Entry.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\frmMaster_Demand.resx">
+      <DependentUpon>frmMaster_Demand.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\rptVendor_Payment_Outstanding_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptVendor_Payment_Outstanding_Report.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\frmMaster_Issue_And_Collection_List.resx">
+      <DependentUpon>frmMaster_Issue_And_Collection_List.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\frmMaster_Collect_Items_From_Stations.resx">
+      <DependentUpon>frmMaster_Collect_Items_From_Stations.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\rptSrock_Inventory_Stock.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptSrock_Inventory_Stock.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\frmStock_Inventory_Report.resx">
+      <DependentUpon>frmStock_Inventory_Report.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\frmMaster_Issue.resx">
+      <DependentUpon>frmMaster_Issue.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\rptVendor_Payment_Paid_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptVendor_Payment_Paid_Report.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\frmVendor_Payment_Reports.resx">
+      <DependentUpon>frmVendor_Payment_Reports.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\rptMaster_Demand.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Demand.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\frmVendor_Payment.resx">
+      <DependentUpon>frmVendor_Payment.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\frmVendor_Payment_List.resx">
+      <DependentUpon>frmVendor_Payment_List.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\frmProcurement_List.resx">
+      <DependentUpon>frmProcurement_List.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\frmProcurement.resx">
+      <DependentUpon>frmProcurement.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\frmMaster_Demand_List.resx">
+      <DependentUpon>frmMaster_Demand_List.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\frmMaster_Vendor_List.resx">
+      <DependentUpon>frmMaster_Vendor_List.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\frmMaster_Vendor.resx">
+      <DependentUpon>frmMaster_Vendor.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\rptMaster_Vendor.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Vendor.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\OPDPaperWaiting.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>OPDPaperWaiting.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptImmunisationScheduleOPDGyn.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptImmunisationScheduleOPDGyn.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptIPDPendingDailyCollection.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptIPDPendingDailyCollection.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptLabOPDSummary.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptLabOPDSummary.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptOPDDailyCollection.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptOPDDailyCollection.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptReferralPaymentModuleDetail.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptReferralPaymentModuleDetail1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptDrugsAdvice.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptDrugsAdvice.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptFitnessCertificate.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptFitnessCertificate.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptImmunisationScheduleOPD.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptImmunisationScheduleOPD.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptMedicalCertificate_OPD.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMedicalCertificate_OPD2.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptOldOpdAndLabPaymentReceipt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptOldOpdAndLabPaymentReceipt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptMedicoLegalCertificate_OPD.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMedicoLegalCertificate_OPD.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptOPDPaperPre.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptOPDPaperPre.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptPrescription.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptPrescription.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptOPDPaper.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptOPDPaper.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptOPDPaymentReceipt_WithTable.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptOPDPaymentReceipt_WithTable.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptIPDExpenceSummary.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptIPDExpenceSummary.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptLicenceSchedule.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptLicenceSchedule1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptReferralConsultantPaymentModule.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptReferralConsultantPaymentModule1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptTDSDetails.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptTDSDetails1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptOPDHistory.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptOPDHistory.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptHeading_old.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptHeading_old.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptBirthCertificate.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptBirthCertificate.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptFitToTravelCertificate.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptFitToTravelCertificate.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptHeading.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptHeading.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptOPDSummary.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptOPDSummary.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptEDDReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptEDDReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptPrescription1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptPrescription1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptSickCertificate.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptSickCertificate.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptSonography.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptSonography.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptANCVisitDetails.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptANCVisitDetails.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptANCInfoAndInvestigations.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptANCInfoAndInvestigations.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptPhysicalFitness.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptPhysicalFitness.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptOPDAndIPDLABSummary.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptOPDAndIPDLABSummary.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptExpenses.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptExpenses.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptLabPaymentReceiptOPDAndPatient.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptLabPaymentReceiptOPDAndPatient.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptFollowUpDateOPD.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptFollowUpDateOPD.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptBankDeposition.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptBankDeposition.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptDailyCollection.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptDailyCollection.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptMaster_Administration_Charges_Percentage.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Administration_Charges_Percentage.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptMaster_AdmissionType.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_AdmissionType.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptMaster_Emergency_Charges.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Emergency_Charges.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptMaster_OPDSurgicalProcedures.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_OPDSurgicalProcedures.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptMaster_Visiting_Consultant.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Visiting_Consultant.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\frm_Report_Viewer_For_All_Masters.resx">
+      <DependentUpon>frm_Report_Viewer_For_All_Masters.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptMaster_Referred_Doc.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Referred_Doc.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptMaster_Consultant.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Consultant.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptMaster_Employee.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Employee.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptMaster_Surgical_Procedure.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Surgical_Procedure.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptMaster_Procedure.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Procedure.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptMaster_Lab_Test.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Lab_Test.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptMaster_Anesthesia.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Anesthesia.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptMaster_Drugs_And_Disposable.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Drugs_And_Disposable.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptMaster_Room_Segment.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Room_Segment.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptMaster_Radiology_Test.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Radiology_Test.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Master_Reports\rptMaster_Login.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptMaster_Login.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptAttachment_Receipt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptAttachment_Receipt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptOPDBalance.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptOPDBalance.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptPatientLabTests.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptPatientLabTests.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptLabPaymentReceipt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptLabPaymentReceipt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptLABSummary.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptLABSummary.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptOPDPaymentReceipt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptOPDPaymentReceipt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\rptOPDSummary_Before_May06.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptOPDSummary_Before_May06.cs</LastGenOutput>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="PRO\rptMaster_Call_Entry.cs">
+      <DependentUpon>rptMaster_Call_Entry.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\frmMaster_Demand.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\frmMaster_Demand.Designer.cs">
+      <DependentUpon>frmMaster_Demand.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\rptVendor_Payment_Outstanding_Report.cs">
+      <DependentUpon>rptVendor_Payment_Outstanding_Report.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\frmMaster_Issue_And_Collection_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\frmMaster_Issue_And_Collection_List.Designer.cs">
+      <DependentUpon>frmMaster_Issue_And_Collection_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\frmMaster_Collect_Items_From_Stations.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\frmMaster_Collect_Items_From_Stations.Designer.cs">
+      <DependentUpon>frmMaster_Collect_Items_From_Stations.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\rptSrock_Inventory_Stock.cs">
+      <DependentUpon>rptSrock_Inventory_Stock.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\frmStock_Inventory_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\frmStock_Inventory_Report.Designer.cs">
+      <DependentUpon>frmStock_Inventory_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\frmMaster_Issue.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\frmMaster_Issue.Designer.cs">
+      <DependentUpon>frmMaster_Issue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\rptVendor_Payment_Paid_Report.cs">
+      <DependentUpon>rptVendor_Payment_Paid_Report.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\frmVendor_Payment_Reports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\frmVendor_Payment_Reports.Designer.cs">
+      <DependentUpon>frmVendor_Payment_Reports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\rptMaster_Demand.cs">
+      <DependentUpon>rptMaster_Demand.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\frmVendor_Payment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\frmVendor_Payment.Designer.cs">
+      <DependentUpon>frmVendor_Payment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\frmVendor_Payment_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\frmVendor_Payment_List.Designer.cs">
+      <DependentUpon>frmVendor_Payment_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\frmProcurement_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\frmProcurement_List.Designer.cs">
+      <DependentUpon>frmProcurement_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\frmProcurement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\frmProcurement.Designer.cs">
+      <DependentUpon>frmProcurement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\frmMaster_Demand_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\frmMaster_Demand_List.Designer.cs">
+      <DependentUpon>frmMaster_Demand_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\frmMaster_Vendor_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\frmMaster_Vendor_List.Designer.cs">
+      <DependentUpon>frmMaster_Vendor_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\frmMaster_Vendor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\frmMaster_Vendor.Designer.cs">
+      <DependentUpon>frmMaster_Vendor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\rptMaster_Vendor.cs">
+      <DependentUpon>rptMaster_Vendor.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptANCVisitDetails.cs">
+      <DependentUpon>rptANCVisitDetails.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptANCInfoAndInvestigations.cs">
+      <DependentUpon>rptANCInfoAndInvestigations.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptOPDAndIPDLABSummary.cs">
+      <DependentUpon>rptOPDAndIPDLABSummary.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptExpenses.cs">
+      <DependentUpon>rptExpenses.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptLabPaymentReceiptOPDAndPatient.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptLabPaymentReceiptOPDAndPatient.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptFollowUpDateOPD.cs">
+      <DependentUpon>rptFollowUpDateOPD.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptBankDeposition.cs">
+      <DependentUpon>rptBankDeposition.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptDailyCollection.cs">
+      <DependentUpon>rptDailyCollection.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptMaster_Administration_Charges_Percentage.cs">
+      <DependentUpon>rptMaster_Administration_Charges_Percentage.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptMaster_AdmissionType.cs">
+      <DependentUpon>rptMaster_AdmissionType.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptMaster_Emergency_Charges.cs">
+      <DependentUpon>rptMaster_Emergency_Charges.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptMaster_OPDSurgicalProcedures.cs">
+      <DependentUpon>rptMaster_OPDSurgicalProcedures.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptMaster_Visiting_Consultant.cs">
+      <DependentUpon>rptMaster_Visiting_Consultant.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\frm_Report_Viewer_For_All_Masters.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\frm_Report_Viewer_For_All_Masters.Designer.cs">
+      <DependentUpon>frm_Report_Viewer_For_All_Masters.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptMaster_Referred_Doc.cs">
+      <DependentUpon>rptMaster_Referred_Doc.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptMaster_Consultant.cs">
+      <DependentUpon>rptMaster_Consultant.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptMaster_Employee.cs">
+      <DependentUpon>rptMaster_Employee.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptMaster_Surgical_Procedure.cs">
+      <DependentUpon>rptMaster_Surgical_Procedure.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptMaster_Procedure.cs">
+      <DependentUpon>rptMaster_Procedure.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptMaster_Lab_Test.cs">
+      <DependentUpon>rptMaster_Lab_Test.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptMaster_Anesthesia.cs">
+      <DependentUpon>rptMaster_Anesthesia.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptMaster_Drugs_And_Disposable.cs">
+      <DependentUpon>rptMaster_Drugs_And_Disposable.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptMaster_Room_Segment.cs">
+      <DependentUpon>rptMaster_Room_Segment.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptMaster_Radiology_Test.cs">
+      <DependentUpon>rptMaster_Radiology_Test.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Master_Reports\rptMaster_Login.cs">
+      <DependentUpon>rptMaster_Login.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptAttachment_Receipt.cs">
+      <DependentUpon>rptAttachment_Receipt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptOPDBalance.cs">
+      <DependentUpon>rptOPDBalance.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptPatientLabTests.cs">
+      <DependentUpon>rptPatientLabTests.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\rptLabPaymentReceipt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptLabPaymentReceipt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptLABSummary.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptLABSummary.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptOPDPaymentReceipt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptOPDPaymentReceipt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\rptOPDSummary_Before_May06.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptOPDSummary_Before_May06.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bluebar-big.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lightbluebar.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rsz_faris-habayeb-lab-icon11.jpg" />
+    <None Include="Resources\Sneha Specialty logo.png" />
+    <None Include="Resources\sneha75x75.png" />
+    <None Include="Resources\logo_Main_Screen.png" />
+    <None Include="Resources\purchase60x601.png" />
+    <None Include="Resources\help60x60.png" />
+    <None Include="Resources\pro60x60.png" />
+    <None Include="Resources\hr60x60.png" />
+    <None Include="Resources\ipd60x60.png" />
+    <None Include="Resources\opd60x60.png" />
+    <None Include="Resources\registration60x60.png" />
+    <None Include="app.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Resources\drops.JPG" />
+    <None Include="Resources\bgcolor.png" />
+    <None Include="Resources\bg_small.png" />
+    <None Include="Resources\bg1.png" />
+    <None Include="Resources\button_search_icon.gif" />
+    <None Include="Resources\bgcolor1.png" />
+    <None Include="Resources\Bicon.png" />
+    <None Include="Resources\billing60x60.png" />
+    <None Include="Resources\admin60x60.png" />
+    <None Include="Resources\bgcolor_hr.png" />
+    <None Include="Resources\bgcolor_hr1.png" />
+    <None Include="Resources\Adarsh_Logo.jpg" />
+    <None Include="Resources\1.jpg" />
+    <None Include="Resources\affordable.jpg" />
+    <Content Include="Resources\faintbluebottom.png" />
+    <None Include="Resources\save_t.bmp" />
+    <None Include="Resources\image002.jpg" />
+    <None Include="Resources\image001.jpg" />
+    <None Include="Resources\Refresh34.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Model\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
